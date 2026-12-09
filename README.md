@@ -1,1 +1,1 @@
-# powerbank-qa-project-
+# qa-project-powerbank
