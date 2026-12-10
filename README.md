@@ -58,8 +58,8 @@
 
 | | | |
 | --- | --- | --- |
-| ![Зверху](images/M-1.jpg) | ![Всередині](images/M-2.jpg) | ![Виходи](images/M-3.jpg) |
+| ![Зверху](images/M-1.jpg) | ![Всередині](images/M-2.jpg) | ![Виходи](images/M-4.jpg) |
 
 | | | |
 | --- | --- | --- |
-| ![Зверху](images/M-4.jpg) | ![Всередині](images/M-5.jpg) | ![Виходи](images/M-6.jpg) |
+| ![Зверху](images/M-3.jpg) | ![Всередині](images/M-5.jpg) | ![Виходи](images/M-6.jpg) |
